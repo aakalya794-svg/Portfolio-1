@@ -1,0 +1,119 @@
+body {
+
+  font-family: 'Poppins', sans-serif;
+
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0, #2193b0, #6dd5ed);
+
+  background-size: 300% 300%;
+
+  animation: gradientBG 12s ease infinite;
+
+  margin: 0;
+
+  padding: 0;
+
+  color: #fff;
+
+  text-align: center;
+
+}
+
+@keyframes gradientBG {
+
+  0% { background-position: 0% 50%; }
+
+  50% { background-position: 100% 50%; }
+
+  100% { background-position: 0% 50%; }
+
+}
+
+header {
+
+  padding: 20px;
+
+}
+
+nav a {
+
+  margin: 10px;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+}
+
+nav a:hover {
+
+  color: yellow;
+
+  text-shadow: 0 0 10px #fff;
+
+}
+
+section {
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+}
+
+.project-card {
+
+  background: rgba(255, 255, 255, 0.1);
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  width: 70%;
+
+  border-radius: 15px;
+
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+
+}
+
+.project-card img {
+
+  width: 40px;
+
+  margin: 0 10px;
+
+  vertical-align: middle;
+
+}
+
+button {
+
+  padding: 10px 20px;
+
+  margin-top: 15px;
+
+  background: #ff6a95;
+
+  border: none;
+
+  border-radius: 10px;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+button:hover {
+
+  background: #ff4a75;
+
+  transform: scale(1.05);
+
+}
